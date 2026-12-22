@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.webp binary
+*.zip binary
+*.epro2 binary
